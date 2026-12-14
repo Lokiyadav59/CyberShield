@@ -1,56 +1,90 @@
-# CyberShield – Cyber Security Awareness Training
+🛡️ CyberShield – Gamified Cybersecurity Awareness Training
 
-**Prepared by:** MANAMASI VEERA RAGHAVULU  
-**Institution:** Sri Venkatesa Perumal College of Engineering and Technology  
-**Submission date:** 16 December 2026
+<p align="center">
+  <strong>Learn • Practice • Protect</strong>
+</p><p align="center">
+  An Interactive Cybersecurity Awareness and Training Platform
+</p>---
 
-## Project summary
-CyberShield is a responsive, gamified, browser-based cyber security awareness learning application for beginners. It teaches social engineering, password hygiene and phishing recognition through structured lessons, knowledge checks and assessments.
+🌐 Live Demo
 
-## Main features
-- Premium responsive dashboard and learning path
-- Three structured beginner learning modules
-- Immediate quiz feedback and completion points
-- Five-question pre-training and post-training assessments
-- Knowledge-gain calculation in percentage points
-- Progress saved in browser local storage
-- Privacy notice and no collection of real credentials
+Visit the Website:
+https://lokiyadav59.github.io/CyberShield/
 
-## Technology stack
-- HTML5 – semantic structure and accessible controls
-- CSS3 – responsive layout and visual design
-- JavaScript – lesson logic, quiz scoring, assessment workflow and local storage
+GitHub Repository:
+https://github.com/Lokiyadav59/CyberShield
 
-## Run the project
-1. Extract the ZIP package.
-2. Open the `CyberShield_Professional_Project` folder in Visual Studio Code.
-3. Open `index.html` in a modern browser. Alternatively, use the VS Code Live Server extension.
-4. Take the pre-test, complete the three learning modules, and take the post-test.
-5. Review points, completion and knowledge gain on the dashboard.
+---
 
-No package installation or backend server is required. An internet connection is only needed for the optional Google Fonts import; system fonts are used if it is unavailable.
+📌 Project Overview
 
-## Project structure
-```text
-CyberShield_Professional_Project/
-  index.html
-  css/
-    style.css
-  js/
-    app.js
-  README.md
-```
+CyberShield is an interactive, gamified cybersecurity awareness and training platform designed to improve users' knowledge of digital security.
 
-## Evaluation methodology
-- **Knowledge gain:** post-test percentage minus pre-test percentage.
-- **Scenario accuracy:** proportion of safe choices in scenario-based exercises.
-- **Engagement:** module completion and quiz participation.
-- **Retention:** repeat a short knowledge assessment after a delay.
+The platform provides structured learning modules, practical assessments, phishing threat recognition, password security awareness, and performance tracking.
 
-For formal evaluation, use equivalent pre/post questions, report group averages and participant count, and avoid collecting passwords, one-time passwords or unnecessary personal information.
+It aims to promote safe online practices through an engaging and user-friendly learning experience.
 
-## Limitations and future work
-This is a front-end educational prototype. Progress is stored only in the current browser and is not synchronized to an instructor or server. A production version could add a secure backend, database, randomized question bank, role-based instructor dashboard, accessibility audit and multilingual content.
+✨ Key Features
 
-## Safety
-This project is for defensive awareness education. Do not enter real credentials into training activities or use the prototype to conduct unauthorized phishing simulations.
+- Cybersecurity Learning Modules – Learn essential cybersecurity concepts.
+- Social Engineering Awareness – Understand common social engineering attacks.
+- Password Security – Learn strong password creation and protection techniques.
+- Phishing Recognition – Identify suspicious emails and online threats.
+- Baseline Assessment – Evaluate initial cybersecurity knowledge.
+- Post-Training Assessment – Measure learning improvements.
+- Performance Tracking – Monitor assessment scores and learning progress.
+- Impact Report – View training performance results.
+
+🧩 Learning Modules
+
+1. Social Engineering
+2. Password Hygiene
+3. Phishing Recognition
+
+🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- GitHub Pages
+
+🚀 How to Run Locally
+
+1. Clone the repository:
+   
+   git clone https://github.com/Lokiyadav59/CyberShield.git
+
+2. Open the project folder:
+   
+   cd CyberShield
+
+3. Open the "index.html" file in your browser or use the VS Code Live Server extension.
+
+🌍 Deployment
+
+CyberShield is deployed using GitHub Pages.
+
+Live Website:
+https://lokiyadav59.github.io/CyberShield/
+
+🎯 Project Objective
+
+The primary objective of CyberShield is to enhance cybersecurity awareness by providing interactive learning experiences and assessments that help users recognize digital threats and adopt safer online practices.
+
+👨‍💻 Developed By
+
+MANAMASI VEERA RAGHAVULU
+
+Institution:
+Sri Venkatesa Perumal College of Engineering and Technology
+
+Project: CyberShield – Gamified Cybersecurity Awareness Training
+
+Submission Date: 16 December 2026
+
+---
+
+<p align="center">
+  <strong>CyberShield – Stay Aware. Stay Secure. Stay Protected. 🔐</strong>
+</p>
