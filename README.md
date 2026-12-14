@@ -81,8 +81,6 @@ Sri Venkatesa Perumal College of Engineering and Technology
 
 Project: CyberShield – Gamified Cybersecurity Awareness Training
 
-Submission Date: 16 December 2026
-
 ---
 
 <p align="center">
