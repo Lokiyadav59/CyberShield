@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberShield beginner cyber security awareness training">
+  <title>CyberShield | Security Awareness Academy</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="CyberShield home"><span class="brand-icon">✦</span><span>Cyber<span class="brand-accent">Shield</span></span></a>
+      <div class="side-label">LEARNING SPACE</div>
+      <a class="nav-link active" href="#overview"><span>▦</span> Overview</a>
+      <a class="nav-link" href="#learning-path"><span>◈</span> Learning path</a>
+      <a class="nav-link" href="#assessment"><span>◎</span> Assessments</a>
+      <a class="nav-link" href="#impact"><span>↗</span> Impact report</a>
+      <div class="sidebar-bottom"><div class="shield-mini">✓</div><b>Stay alert. Stay secure.</b><small>Security is everyone's responsibility.</small></div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar"><div><span class="breadcrumb">ACADEMY / </span><strong>OVERVIEW</strong></div><div class="top-status"><span class="status-dot"></span> BEGINNER TRACK <span class="avatar">CS</span></div></header>
+      <section class="welcome" id="overview">
+        <div class="welcome-copy">
+          <p class="eyebrow">CYBERSECURITY AWARENESS PROGRAM</p>
+          <h1>Make security<br><em>second nature.</em></h1>
+          <p class="welcome-text">Build practical digital safety habits through guided lessons, real-world decisions and quick knowledge checks.</p>
+          <div class="welcome-actions"><button class="btn btn-primary" id="beginBtn">Begin training <span>↗</span></button><a class="quiet-link" href="#assessment">Take baseline assessment</a></div>
+        </div>
+        <div class="hero-visual" aria-label="Shield security illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-shield">✦</div>
+          <span class="float-chip chip-one">IDENTITY</span><span class="float-chip chip-two">PRIVACY</span><span class="float-chip chip-three">TRUST</span>
+        </div>
+        <div class="hero-foot"><span>01 — LEARN</span><span>02 — PRACTISE</span><span>03 — IMPROVE</span></div>
+      </section>
+
+      <section class="metric-row" aria-label="Your learning progress">
+        <article class="metric-card"><span class="metric-label">TOTAL POINTS</span><strong id="pointsValue">0</strong><small>Earn points as you learn</small><span class="metric-icon">✧</span></article>
+        <article class="metric-card"><span class="metric-label">MODULES COMPLETED</span><strong id="modulesValue">0<span class="small-total"> / 3</span></strong><small id="modulesCaption">Your learning journey starts here</small><span class="metric-icon">◈</span></article>
+        <article class="metric-card"><span class="metric-label">LEARNING PROGRESS</span><strong id="progressValue">0%</strong><div class="progress-track"><span id="progressBar"></span></div><small>Based on completed modules</small></article>
+        <article class="metric-card"><span class="metric-label">CURRENT LEVEL</span><strong class="level-value" id="levelValue">Starter</strong><small>Build your security confidence</small><span class="metric-icon">⬡</span></article>
+      </section>
+
+      <section class="section-block" id="learning-path">
+        <div class="section-title"><div><p class="eyebrow">YOUR CURRICULUM</p><h2>Learning path</h2><p class="section-subtitle">Three essential skills. One safer digital you.</p></div><span class="section-count">03 MODULES</span></div>
+        <div class="module-grid">
+          <article class="module-card">
+            <div class="module-top"><span class="module-number">01</span><span class="module-symbol">♧</span></div>
+            <div class="module-tag">PEOPLE &amp; TRUST</div><h3>Social Engineering</h3>
+            <p>Recognise manipulation, impersonation and pressure tactics before responding.</p>
+            <div class="module-meta"><span>◷ 5–7 MIN</span><span class="module-state" id="state-social">NOT STARTED</span></div>
+            <button class="module-action" data-open="social">Explore module <span>→</span></button>
+          </article>
+          <article class="module-card featured">
+            <div class="module-top"><span class="module-number">02</span><span class="module-symbol">⌑</span></div>
+            <div class="module-tag">ACCOUNT PROTECTION</div><h3>Password Hygiene</h3>
+            <p>Protect accounts with unique passphrases, password managers and MFA.</p>
+            <div class="module-meta"><span>◷ 5–7 MIN</span><span class="module-state" id="state-password">NOT STARTED</span></div>
+            <button class="module-action" data-open="password">Explore module <span>→</span></button>
+          </article>
+          <article class="module-card">
+            <div class="module-top"><span class="module-number">03</span><span class="module-symbol">✉</span></div>
+            <div class="module-tag">MESSAGES &amp; LINKS</div><h3>Phishing Recognition</h3>
+            <p>Spot suspicious senders, deceptive links and unexpected attachments.</p>
+            <div class="module-meta"><span>◷ 5–7 MIN</span><span class="module-state" id="state-phishing">NOT STARTED</span></div>
+            <button class="module-action" data-open="phishing">Explore module <span>→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="assessment-layout section-block" id="assessment">
+        <div class="assessment-card">
+          <p class="eyebrow">KNOWLEDGE CHECK</p><h2>Measure what<br>you know.</h2>
+          <p>Take a short baseline assessment before training and a post-training assessment after completing all modules.</p>
+          <div class="assessment-actions"><button class="btn btn-primary" id="preTestBtn">Start pre-test</button><button class="btn btn-outline" id="postTestBtn">Start post-test</button></div>
+          <small class="assessment-note">Five questions · Multiple choice · Instant results</small>
+        </div>
+        <div class="assessment-side">
+          <div class="score-box"><span>BASELINE SCORE</span><strong id="preScore">—</strong><small>Complete the pre-test to set your baseline.</small></div>
+          <div class="score-box"><span>POST-TRAINING SCORE</span><strong id="postScore">—</strong><small>Available after completing the learning path.</small></div>
+          <div class="score-box gain-box"><span>KNOWLEDGE GAIN</span><strong id="gainScore">—</strong><small>Post-test minus pre-test, in percentage points.</small></div>
+        </div>
+      </section>
+
+      <section class="section-block impact-section" id="impact">
+        <div class="section-title"><div><p class="eyebrow">TRAINING EVALUATION</p><h2>Beyond completion</h2><p class="section-subtitle">A useful training program measures understanding, behaviour and retention.</p></div></div>
+        <div class="impact-grid">
+          <div><span class="impact-index">01</span><b>Knowledge gain</b><p>Compare baseline and post-training assessment scores.</p></div>
+          <div><span class="impact-index">02</span><b>Scenario accuracy</b><p>Track safe choices in realistic security situations.</p></div>
+          <div><span class="impact-index">03</span><b>Engagement</b><p>Review module completion and quiz participation.</p></div>
+          <div><span class="impact-index">04</span><b>Retention</b><p>Repeat a short assessment after a delay.</p></div>
+        </div>
+        <p class="privacy-note"><span>●</span> DEMO PRIVACY: Learning progress is stored locally in this browser. No passwords or personal credentials are requested or transmitted.</p>
+      </section>
+      <footer><span>CYBERSHIELD AWARENESS ACADEMY</span><span>LEARN RESPONSIBLY · VERIFY ALWAYS</span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="lessonModal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeLesson" aria-label="Close lesson">×</button>
+      <p class="eyebrow" id="modalKicker">MODULE 01</p><h2 id="modalTitle">Lesson title</h2><p class="modal-intro" id="modalIntro"></p>
+      <div class="lesson-columns"><div><h3>Key practices</h3><ul id="modalTips"></ul></div><div class="scenario-mini"><span>REMEMBER</span><p id="modalRemember"></p></div></div>
+      <div class="quiz-divider"></div><p class="eyebrow">KNOWLEDGE CHECK</p><h3 id="quizQuestion"></h3><div id="quizOptions" class="quiz-options"></div><p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p>
+      <button class="btn btn-primary modal-done" id="modalDone" hidden>Return to learning path</button>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="testModal" hidden>
+    <section class="modal-card test-card" role="dialog" aria-modal="true" aria-labelledby="testTitle">
+      <button class="modal-close" id="closeTest" aria-label="Close assessment">×</button>
+      <p class="eyebrow" id="testKicker">ASSESSMENT</p><h2 id="testTitle">Knowledge assessment</h2>
+      <div class="test-progress"><span id="testProgress"></span></div><p class="test-count" id="testCount">Question 1 of 5</p>
+      <h3 id="testQuestion"></h3><div id="testOptions" class="quiz-options"></div><p id="testFeedback" class="quiz-feedback" aria-live="polite"></p>
+      <button class="btn btn-primary" id="nextQuestion" disabled>Next question →</button>
+      <div id="testResult" hidden></div>
+    </section>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
