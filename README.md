@@ -1,4 +1,4 @@
-# CyberShield – Professional Cyber Security Awareness Training
+# CyberShield – Cyber Security Awareness Training
 
 **Prepared by:** MANAMASI VEERA RAGHAVULU  
 **Institution:** Sri Venkatesa Perumal College of Engineering and Technology  
